@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home Accessories - Product List</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: #cfe9ff;
+      margin: 0;
+      padding: 40px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .product-container {
+      background-color: #fff;
+      border-radius: 15px;
+      padding: 25px 40px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      width: 90%;
+      max-width: 1100px;
+    }
+
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 25px;
+    }
+
+    .header h2 {
+      font-size: 22px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .cart-count {
+      background-color: #007bff;
+      color: white;
+      padding: 6px 12px;
+      border-radius: 20px;
+      font-size: 14px;
+    }
+
+    .products {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: space-between;
+    }
+
+    .product-card {
+      background-color: #fff;
+      border-radius: 15px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      width: 180px;
+      padding: 15px;
+      position: relative;
+      text-align: center;
+      transition: transform 0.2s;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .product-card img {
+      width: 100%;
+      height: 150px;
+      border-radius: 10px;
+      object-fit: cover;
+    }
+
+    .product-card h4 {
+      font-size: 15px;
+      margin: 10px 0 5px;
+    }
+
+    .product-card p {
+      color: #007bff;
+      font-weight: 600;
+    }
+
+    .cart-icon {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background-color: #007bff;
+      color: white;
+      border-radius: 50%;
+      width: 25px;
+      height: 25px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    @media (max-width: 768px) {
+      .products {
+        justify-content: center;
+      }
+      .product-card {
+        width: 45%;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .product-card {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="product-container">
+    <div class="header">
+      <h2>🛒 Product Lists (Home Accessories)</h2>
+      <div class="cart-count" id="cartCount">Cart Items:10</div>
+    </div>
+
+    <div class="products">
+      <div class="product-card">
+        <div class="cart-icon" onclick="addToCart()">🛍</div>
+        <img src="table lamb.jpg" alt="Table Lamp">
+        <h4>Table Lamp</h4>
+        <p>₹1299</p>
+      </div>
+
+      <div class="product-card">
+        <div class="cart-icon" onclick="addToCart()">🛍</div>
+        <img src="wall clock.jpg" alt="Wall Clock">
+        <h4>Wall Clock</h4>
+        <p>₹899</p>
+      </div>
+
+      <div class="product-card">
+        <div class="cart-icon" onclick="addToCart()">🛍</div>
+        <img src="Decorative Vase.jpg" alt="Decorative Vase">
+        <h4>Decorative Vase</h4>
+        <p>₹599</p>
+      </div>
+
+      <div class="product-card">
+        <div class="cart-icon" onclick="addToCart()">🛍</div>
+        <img src="Cushion Set.jpg" alt="Cushion Set">
+        <h4>Cushion Set</h4>
+        <p>₹799</p>
+      </div>
+
+      <div class="product-card">
+        <div class="cart-icon" onclick="addToCart()">🛍</div>
+        <img src="Wall Art Frame.jpg" alt="Wall Art Frame">
+        <h4>Wall Art Frame</h4>
+        <p>₹999</p>
+      </div>
+      <div class="product-card">
+        <div class="cart-icon" onclick="addToCart()">🛍</div>
+        <img src="shoe stand.jpg" alt="shoe stand">
+        <h4>shoe stand</h4>
+        <p>₹900</p>
+      </div>
+      <div class="product-card">
+        <div class="cart-icon" onclick="addToCart()">🛍</div>
+        <img src="wall stickers.jpg" alt="wall sticker">
+        <h4>wall stickers</h4>
+        <p>₹110</p>
+      </div>
+      <div class="product-card">
+        <div class="cart-icon" onclick="addToCart()">🛍</div>
+        <img src="cloth hanger.jpg" alt="cloth hanger">
+        <h4>cloth hanger</h4>
+        <p>₹200</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let cartItems = 0;
+    function addToCart() {
+      cartItems++;
+      document.getElementById("cartCount").textContent = `Cart Items: ${cartItems}`;
+    }
+  </script>
+
+</body>
+</html>
